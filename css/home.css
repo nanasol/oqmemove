@@ -1,0 +1,207 @@
+main {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 35px 20px 60px;
+}
+
+.ap {
+    background-color: #fff6d5;
+    padding: 45px 50px;
+    margin-bottom: 40px;
+    min-height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+}
+
+.ap p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;
+    color: #111111;
+}
+
+
+.cardcontainer {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    }
+
+.cardcontainer a {
+    text-decoration: none;
+    color: inherit;
+    flex: 1;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.cardcontainer a:hover {
+    transform: scale(1.05);
+}
+
+.introcards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.introcards img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    padding: 6px;
+    display: block;
+    border-radius: 12px;
+}
+
+.introcards p {
+    width: 85%;
+    background-color: #fff6d5;
+    text-align: center;
+    padding: 6px 10px;
+    margin-top: 15px;
+    font-size: 17px;
+    color: #70561e;
+    border-radius: 8px;
+}
+
+.elliot {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px; 
+}
+
+.elliot img {
+    width: 150px;
+    height: auto;
+    display: block; 
+    filter: drop-shadow(0px 6px 8px rgba(0, 0, 0, 0.45));
+    animation: respirar 3s infinite ease-in-out;
+}
+
+
+@keyframes respirar {
+  0% {
+    transform: scale(1);   
+  }
+  50% {
+    transform: scale(1.04); 
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* explicacao */
+
+.exp {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin-top: 60px;
+    padding-bottom: 60px;
+}
+
+
+.esquerda, .direita {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    scroll-margin-top: 100px; /* faz o scroll daquela ddescida parar 100px antes dos coiso texto */
+}
+
+.direita {
+    flex-direction: row-reverse;
+}
+
+.esquerda img, .direita img {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.esquerda img{
+    animation: didie1 1.2s steps(1) infinite;
+}
+
+.direita img{
+    animation: didie2 1.2s steps(1) infinite;   
+}
+
+@keyframes didie1 {
+    0% {
+        transform: rotate(-10deg);
+    }
+    50% {
+        transform: rotate(10deg);
+    }
+}
+
+@keyframes didie2 {
+    0% {
+        transform: rotate(10deg);
+    }
+    50% {
+        transform: rotate(-10deg);
+    }
+}
+
+.texto {
+    flex: 1;
+    background-color: #fff6d5;
+    padding: 30px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    border-radius: 50px;
+}
+
+.texto p {
+    font-size: 16px;
+    line-height: 1.6; /* altura da linha do texto */
+    color: #111111;
+}
+
+.ds{
+    font-family: "Bitcount Grid Double", system-ui;
+}
+
+/* responsividade */
+
+@media (max-width: 768px) {
+    .ap {
+        padding: 25px 20px;
+    }
+
+    .ap p {
+        font-size: 16px;
+    }
+
+    .cardcontainer {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .introcards img {
+        height: 200px;
+    }
+
+    .esquerda, .direita {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .esquerda img, .direita img {
+        width: 100%;
+        max-width: 280px;
+        height: 240px;
+    }
+
+    .texto {
+        padding: 25px 20px;
+    }
+}
